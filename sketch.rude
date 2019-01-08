@@ -1,0 +1,23 @@
+namespace gurps.core
+
+ent Haut {
+  BasicAttribute(10) ST
+  BasicAttribute(20) DX
+  BasicAttribute(20) IQ
+  BasicAttribute(10) HT
+  feat
+}
+
+trait PointAttribute(div) {
+  num points
+  derive = points / div
+}
+
+namespace gurps.high_tech
+
+import gurps.core
+
+ent character_high_tech extends gurps.core.character {
+  feat
+}
+

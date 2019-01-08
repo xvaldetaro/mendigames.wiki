@@ -38,7 +38,7 @@ would hesitate at, due to the risk, but that a career adventurer would regard as
 
 ## Time Spent
 ### Extra Time
-bonus to a noncombat action: 
+bonus to a noncombat action:
 * 2x gives +1, 4x gives +2, 8x gives +3, 15x gives +4, and 30x gives +5
 
 ### Hurrying
@@ -119,12 +119,12 @@ Common DC for climb see p349
 Taking a deep breath requires Concentration maneuver
 
 ## Jumping
-* High Jump: (15 * Move - 25) cm 
-* Broad Jump: (2 * Move - 3) feet. + running speed if running 
+* High Jump: (15 * Move - 25) cm
+* Broad Jump: (2 * Move - 3) feet. + running speed if running
 * Multiply by encumbrance
 
 ## Running
-* Sprinting adds 20% Move after one second. 
+* Sprinting adds 20% Move after one second.
   * Roll HT or Running every 15s to not lose 1FP
 * Paced Running: 1/2 of sprinting speed
   * Roll HT or Running every minute to not lose 1FP
@@ -141,7 +141,7 @@ Increase any reasonable stat with Will roll and 1FP
 * Critical success avoid FP loss
 * Critical failure loses HP equal to spent FP
 
-# Sense Rolls 
+# Sense Rolls
 
 ## Vision
 * -1 to -9 for darkness

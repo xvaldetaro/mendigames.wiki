@@ -9,10 +9,10 @@ See starting wealth p26
 * Status 4: A mid-sized mansion, several other properties, a yacht or private light aircraft, a limousine, a few luxury cars, and many servants (often including at least one bodyguard).
 * Status 3: A small mansion, a few other properties, a small yacht, a number of luxury cars or other vehicles, and a handful of servants.
 * Status 2: A large house with grounds, one or two other properties, a couple of expensive cars, a few other vehicles, and a housekeeper.
-* Status 1: A comfortable house or condominium, a nice new car or a couple of older ones, and perhaps a boat or other recreational vehicle. 
-* Status 0: A house (heavily mortgaged) or large apartment, and a car. 
+* Status 1: A comfortable house or condominium, a nice new car or a couple of older ones, and perhaps a boat or other recreational vehicle.
+* Status 0: A house (heavily mortgaged) or large apartment, and a car.
 * Status -1: A small or shared apartment, or a decaying or derelict
-house in a bad neighborhood, and possibly a used (or stolen!) car. 
+house in a bad neighborhood, and possibly a used (or stolen!) car.
 * Status -2: A room in a flophouse or shelter . . . or a patch of sidewalk
 
 # Cost of Living
@@ -24,10 +24,10 @@ Status due to rank does not count to cost of living
 # Traveling
 daily 20% of usual monthly cost, but can go one level below status.
 In the modern world:
-* Status -1 means a dingy flophouse; 
-* Status 0, a typical hotel or motel; 
-* Status 1, a good hotel; 
-* Status 2, a luxury hotel suite; 
+* Status -1 means a dingy flophouse;
+* Status 0, a typical hotel or motel;
+* Status 1, a good hotel;
+* Status 2, a luxury hotel suite;
 * Status 3 and higher, a swanky resort.
 
 # Food
@@ -42,7 +42,7 @@ To buy one single outfit of a Status:
 * Winter Clothes: 30% costl
 * Formal Wear: 40% costl
 
-# Weapons 
+# Weapons
 
 ## Legality class
 The availability of a given item in a particular society depends on the interaction between the item’s LC and the society’s “Control Rating”; see Control Rating and Legality Class p507.
@@ -56,7 +56,7 @@ Divide target's DR by it before subtracting it from damage
 ## Damage Type
 | Abbreviation | Type | Mod |
 | --- | --- | --- |
-| aff | affliction |  | 
+| aff | affliction |  |
 | burn | burning | |
 | cor | corrosion | |
 | cr | crushing | |
@@ -74,7 +74,7 @@ Divide target's DR by it before subtracting it from damage
 Marked by an "ex" after crushing or burning dmg
 Damage Decay = Damage / (3 * yardsFromCenter)
 
-### Frag dmg 
+### Frag dmg
 cutting damage in a radius based on damage dice (see p414)
 Radius = 5 * fragDmgDice yards
 
@@ -101,7 +101,7 @@ see Parrying p376
 
 ## Acc (Accuracy)
 * Add Acc to your skill if you took an Aim maneuver on the turn prior.
-* If the weapon has a scope, the bonus appears as a separate mod after weapon's base Acc; e.g., "7+2" 
+* If the weapon has a scope, the bonus appears as a separate mod after weapon's base Acc; e.g., "7+2"
 
 ## Range
 * If weapon has only one range number, this is the Max Range
@@ -132,10 +132,10 @@ Minimum ST to use
 * -1 skill per lacking ST point
 * Lose one extra FP if fight causes fatigue
 
-### Dagger 
+### Dagger
 * means two-handed.
 * need 1.5x ST to use with one hand, but becomes unready
-* need 2x ST to not become unready 
+* need 2x ST to not become unready
 
 ### Double dagger
 * Requires 2 hands and bcomes unready
@@ -204,4 +204,68 @@ Armor DR subtracts directly from dmg.
 
 # Misc equipment
 see p288 for list
+
+# Special Melee weapon rules
+
+## Cloaks
+* Can use it to grapple unarmed, reach C,1
+* Feit and block vision
+
+## Fencing
+* +3 to Parry when retreating
+* half penalty for multiple parries
+* full encumbrance penalty
+* can't parry flails.
+
+## Flails
+* Causes -4 penalty on defender's parry
+* Causes -2 penalty on blocks
+
+## Picks
+* After penetrating dmg, need ST roll to free it (Ready maneuver)
+* Does half the "going in" damage, when coming out
+* If foe moves, QC ST:
+  * attacker win holds foe
+  * defender win takes the pick out of attack
+  * Tie pulls weapon out of defender
+
+# Special Ranged Attacks
+
+## Crossbows
+* 1 turn to ready a bolt
+* 1 turn to load the bolt in the crossbow
+* 2 seconds to cock for <= ST
+  * 6 seconds for <= ST+1,2
+  * 20 seconds for 3,4
+
+## Grenades
+* 1 Ready to grab
+* 1 Ready to pull pin
+
+## Firearm Accessories
+
+### Bipods and Tripods
+* Bipod: prone shooter treats as braced, ST req 2/3
+  * Needs Ready to open, close it
+* Mounting: ignore ST requirement
+  * 3 Readys to setup
+
+### Laser Sights
+* +1 to hit if you can see it
+* +1 to dodge if target can see it
+* Free action to activate it
+
+### Scopes
+* Fixed-Power: aim for at least bonus seconds
+* Variable-power: bonus = aim rounds
+  * Scopes are variable power by default
+
+### Silencers
+* Hearing+5 for an unsilenced shot
+  * additional -4 (low-powered gun noisy environment)
+  * additional +4 (high-powered gun silent env)
+  * Silencers add from -4 to -6 (depends on quality)
+
+
+
 

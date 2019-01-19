@@ -1,23 +1,43 @@
-namespace gurps.core
-
-ent Haut {
-  BasicAttribute(10) ST
-  BasicAttribute(20) DX
-  BasicAttribute(20) IQ
-  BasicAttribute(10) HT
-  feat
+template trait BasicAttribute {
+  number Value
+  derive Modifier: (value - 10) / 2
 }
 
-trait PointAttribute(div) {
-  num points
-  derive = points / div
+gradient Size {
+  tiny, small, medium, large
 }
 
-namespace gurps.high_tech
-
-import gurps.core
-
-ent character_high_tech extends gurps.core.character {
-  feat
+feat Base {
+  trait level: number
+  trait constitution: BasicAttribute
+  trait size: number
 }
 
+feat Movable {
+  trait speed: number
+  trait position: number
+}
+
+# will be in the World file
+
+gradient Lighting { darkness, dim, bright }
+gradient Visibility { blind, dim, normal }
+feat Vision {
+  trait seeTarget: Visibility = World.lighting
+  mod = if (seeTarget == dim) {
+    ent.Skill.perception.mod(dis)
+  } else if (seeTarget == darkness) {
+  }
+}
+
+feat Dwarf {
+  category race
+  mod Constitution = it + 2
+  set Base.size = Size.small
+  set Movable.speed = 25
+  feat Darkvision
+}
+
+feat Darkvision {
+  mod ViewRange.dim -> World.lighting +
+}

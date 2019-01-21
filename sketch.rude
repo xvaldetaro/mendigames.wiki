@@ -1,27 +1,91 @@
-template trait BasicAttribute {
-  number Value
-  derive Modifier: (value - 10) / 2
+fun max()
+fun min()
+fun dist()
+
+BasicAttribute {
+  val value: num
+  fun modifier: num = (value - 10) / 2
 }
 
 gradient Size {
   tiny, small, medium, large
 }
 
-feat Base {
-  trait level: number
-  trait constitution: BasicAttribute
-  trait size: number
+trait Base {
+  val level: num
+  fun proficiency: num = (level / 3)
+  val constitution: BasicAttribute
+  val size: num
 }
 
-feat Movable {
-  trait speed: number
-  trait position: number
+trait Attack {
+  fun attackMod: num
+  fun dmg: num
+  act attack(target) {
+    val roll = d20 + attackMod
+    if (roll > target.Base.ac) {
+      target.Base.damage = dmg
+    }
+  }
+}
+
+trait DamageReduction {
+  val value: num
+  filter reduceDamage() Base.damage
+}
+
+gradient Visibility { blind, dim, normal }
+
+trait Vision {
+  fun canSee: Visibility = (scene, target) -> {
+    if (scene.lighting(Pos.x, Pos.y) == scene.darkness || World.lighting(target.Pos.x, target.Pos.y) == Lighting.darkness) {
+      return Visibility.blind
+    } else if (World.lighting(Pos.x, Pos.y) == Lighting.dim || World.lighting(target.Pos.x, target.Pos.y) == Lighting.dim) {
+      return Visibility.dim
+    } else {
+      return Visibility.normal
+    }
+  }
+
+  mod AttackOut = (target) -> {
+    val vision = me.Vision.vision(target)
+    if (vision == Visibility.blind) {
+      me.AttackOut.disadv = true
+    }
+  }
+  lens me.Skill.perception = if (vision == Visibility.dim) {
+      me.Skill.perception
+    }
+  }
+}
+
+gradient WeaponType { simple, martial }
+
+feat Proficiency {
+  weaponTypes: WeaponType[]
+  weapons: Weapon[]
+}
+
+feat Weapon {
+  weaponType: WeaponType
+  range: num
+}
+
+feat Blinded {
+  # automatically fails check that requires sight
+  # attack rolls against have adv, attack rolls disadv
+}
+
+feat Pos {
+  num x
+  num y
+  num dist: (target) -> sqrt((x-target.Pos.x)^2 + (y-target.Pos.y)^2)
+  num speed: number
 }
 
 # will be in the World file
 
 gradient Lighting { darkness, dim, bright }
-gradient Visibility { blind, dim, normal }
 feat Vision {
   trait seeTarget: Visibility = World.lighting
   mod = if (seeTarget == dim) {

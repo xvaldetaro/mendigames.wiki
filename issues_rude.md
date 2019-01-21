@@ -1,4 +1,4 @@
 mod application priority
 
 reserved keywords:
-max, min, feat, trait, gradient, template, category, dis
+me, feat, gradient, template, category, sqrt
